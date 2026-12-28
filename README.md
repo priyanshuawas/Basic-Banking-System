@@ -51,14 +51,7 @@ You need PHP with the `mysqli` extension, and MySQL.
 
 3. Set your MySQL username and password in `connection.php`.
 
-4. Rename two files so they match the links in the pages:
-
-   ```bash
-   mv "view_customers,php" view_customers.php
-   mv transtation_history.php transaction_history.php
-   ```
-
-5. Start the app and open <http://localhost:8000>:
+4. Start the app and open <http://localhost:8000>:
 
    ```bash
    php -S localhost:8000
